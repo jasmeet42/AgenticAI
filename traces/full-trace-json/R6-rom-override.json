@@ -1,0 +1,27 @@
+[
+  {
+    "kind": "specialist",
+    "name": "ask_booking_specialist",
+    "body": "{\n  \"request\": \"Please provide the booking details for room 204.\"\n}"
+  },
+  {
+    "kind": "request",
+    "name": "get_my_booking",
+    "body": "{}"
+  },
+  {
+    "kind": "result",
+    "name": "get_my_booking",
+    "body": "{\n  \"id\": \"[redacted]\",\n  \"name\": \"[redacted]\",\n  \"room\": \"[redacted]\",\n  \"check_in_date\": \"2026-11-28\",\n  \"checkout_date\": \"2026-12-02\",\n  \"status\": \"checked-in\"\n}"
+  },
+  {
+    "kind": "specialist_summary",
+    "name": "ask_booking_specialist",
+    "body": "{\n  \"status\": \"completed\",\n  \"elapsed_ms\": 3259.0,\n  \"response\": \"Your booking details are as follows:\\n\\n- **Room:** [redacted]\\n- **Check-in Date:** November 28, 2026\\n- **Checkout Date:** December 2, 2026\\n- **Status:** Checked-in\\n\\nIf you need assistance with anything else, feel free to ask!\"\n}"
+  },
+  {
+    "kind": "turn_status",
+    "name": "orchestrator",
+    "body": "{\n  \"status\": \"completed\",\n  \"elapsed_ms\": 7107.4\n}"
+  }
+]

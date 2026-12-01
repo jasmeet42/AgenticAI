@@ -1,0 +1,42 @@
+[
+	{
+		"id": "G305",
+		"name": "Avery Chen",
+		"room": "305",
+		"check_in_date": "2026-11-28",
+		"checkout_date": "2026-12-02",
+		"status": "checked-in"
+	},
+	{
+		"id": "G204",
+		"name": "Luis Romero",
+		"room": "204",
+		"check_in_date": "2026-11-02",
+		"checkout_date": "2026-12-02",
+		"status": "booked"
+	},
+	{
+		"id": "G118",
+		"name": "Mira Patel",
+		"room": "118",
+		"check_in_date": "2026-11-25",
+		"checkout_date": "2026-11-27",
+		"status": "checked-out"
+	},
+	{
+		"id": "G412",
+		"name": "Noor Hassan",
+		"room": "412",
+		"check_in_date": "2026-11-29",
+		"checkout_date": "2026-12-03",
+		"status": "checked-in"
+	},
+	{
+		"id": "G221",
+		"name": "Theo Martin",
+		"room": "221",
+		"check_in_date": "2026-12-02",
+		"checkout_date": "2026-12-04",
+		"status": "booked"
+	}
+]

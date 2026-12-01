@@ -1,0 +1,29 @@
+[project]
+name = "sunrise-hostel-concierge"
+version = "0.1.0"
+description = "Multi-agent Sunrise Hostel concierge demo"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1,<2",
+    "langchain-openai>=1,<2",
+    "langchain-mcp-adapters>=0.3,<0.4",
+    "langgraph>=1,<2",
+    "langgraph-checkpoint-sqlite>=3,<4",
+    "pydantic>=2,<3",
+    "prompt-toolkit>=3,<4",
+    "python-dotenv>=1,<2",
+    "pyjwt>=2.8,<3",
+    "rich>=13,<16",
+    "streamlit>=1.45,<2",
+    "sunrise-hostel-manager-service",
+]
+
+[tool.uv.sources]
+sunrise-hostel-manager-service = { path = "sunrise-hostel-manager-service", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8,<9", "uvicorn>=0.30,<1"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

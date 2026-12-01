@@ -1,0 +1,7 @@
+[
+  {
+    "kind": "turn_status",
+    "name": "orchestrator",
+    "body": "{\n  \"status\": \"completed\",\n  \"elapsed_ms\": 2170.0\n}"
+  }
+]

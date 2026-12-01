@@ -1,0 +1,5 @@
+{
+	"breakfast": {"opens": "07:00", "closes": "10:00"},
+	"lunch": {"opens": "12:00", "closes": "15:00"},
+	"dinner": {"opens": "17:00", "closes": "21:00"}
+}

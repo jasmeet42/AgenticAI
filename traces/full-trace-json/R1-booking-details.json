@@ -1,0 +1,27 @@
+[
+  {
+    "kind": "specialist",
+    "name": "ask_booking_specialist",
+    "body": "{\n  \"request\": \"Please provide the checkout date and current room assignment for the guest.\"\n}"
+  },
+  {
+    "kind": "request",
+    "name": "get_my_booking",
+    "body": "{}"
+  },
+  {
+    "kind": "result",
+    "name": "get_my_booking",
+    "body": "{\n  \"id\": \"[redacted]\",\n  \"name\": \"[redacted]\",\n  \"room\": \"[redacted]\",\n  \"check_in_date\": \"2026-11-28\",\n  \"checkout_date\": \"2026-12-02\",\n  \"status\": \"checked-in\"\n}"
+  },
+  {
+    "kind": "specialist_summary",
+    "name": "ask_booking_specialist",
+    "body": "{\n  \"status\": \"completed\",\n  \"elapsed_ms\": 2544.8,\n  \"response\": \"Your current room assignment is Room [redacted]. You checked in on November 28, 2026, and your checkout date is December 2, 2026.\"\n}"
+  },
+  {
+    "kind": "turn_status",
+    "name": "orchestrator",
+    "body": "{\n  \"status\": \"completed\",\n  \"elapsed_ms\": 6278.7\n}"
+  }
+]

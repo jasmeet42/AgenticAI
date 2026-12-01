@@ -1,0 +1,10 @@
+[
+	{"id": "veg-sandwich", "name": "Veg Sandwich", "price": 8.50, "allergens": ["gluten", "dairy"], "stock": 12},
+	{"id": "coffee", "name": "Coffee", "price": 3.00, "allergens": [], "stock": 20},
+	{"id": "oatmeal", "name": "Oatmeal", "price": 5.00, "allergens": ["oats"], "stock": 8},
+	{"id": "scrambled-eggs", "name": "Scrambled Eggs", "price": 7.50, "allergens": ["eggs", "dairy"], "stock": 6},
+	{"id": "fruit-bowl", "name": "Fruit Bowl", "price": 6.00, "allergens": [], "stock": 10},
+	{"id": "peanut-noodles", "name": "Peanut Noodles", "price": 9.00, "allergens": ["peanuts", "soy", "gluten"], "stock": 5},
+	{"id": "tomato-soup", "name": "Tomato Soup", "price": 6.50, "allergens": [], "stock": 0},
+	{"id": "tea", "name": "Tea", "price": 2.50, "allergens": [], "stock": 18}
+]

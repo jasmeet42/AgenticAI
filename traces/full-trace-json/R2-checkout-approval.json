@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "specialist",
+    "name": "ask_booking_specialist",
+    "body": "{\n  \"request\": \"Please check out the guest on December 2, 2026, at 7:00 AM.\"\n}"
+  },
+  {
+    "kind": "specialist_summary",
+    "name": "ask_booking_specialist",
+    "body": "{\n  \"status\": \"failed\",\n  \"elapsed_ms\": 3188.9,\n  \"response\": \"\",\n  \"error\": \"GraphInterrupt\"\n}"
+  },
+  {
+    "kind": "turn_status",
+    "name": "orchestrator",
+    "body": "{\n  \"status\": \"waiting_for_approval\",\n  \"elapsed_ms\": 5090.9\n}"
+  },
+  {
+    "kind": "specialist",
+    "name": "ask_booking_specialist",
+    "body": "{\n  \"request\": \"Please check out the guest on December 2, 2026, at 7:00 AM.\"\n}"
+  },
+  {
+    "kind": "request",
+    "name": "get_my_booking",
+    "body": "{}"
+  },
+  {
+    "kind": "result",
+    "name": "get_my_booking",
+    "body": "{\n  \"id\": \"[redacted]\",\n  \"name\": \"[redacted]\",\n  \"room\": \"[redacted]\",\n  \"check_in_date\": \"2026-11-28\",\n  \"checkout_date\": \"2026-12-02\",\n  \"status\": \"checked-in\"\n}"
+  },
+  {
+    "kind": "request",
+    "name": "request_booking_action",
+    "body": "{\n  \"action\": \"check_out\",\n  \"action_date\": \"2026-12-02\",\n  \"action_time\": \"07:00\"\n}"
+  },
+  {
+    "kind": "result",
+    "name": "request_booking_action",
+    "body": "{\n  \"confirmed\": true,\n  \"guest_id\": \"[redacted]\",\n  \"room\": \"[redacted]\",\n  \"action\": \"check_out\",\n  \"date\": \"2026-12-02\",\n  \"time\": \"07:00\",\n  \"message\": \"Check Out request confirmed for room [redacted] on 2026-12-02 at 07:00.\"\n}"
+  },
+  {
+    "kind": "specialist_summary",
+    "name": "ask_booking_specialist",
+    "body": "{\n  \"status\": \"completed\",\n  \"elapsed_ms\": 1741.1,\n  \"response\": \"Your check-out request for room [redacted] has been confirmed for December 2, 2026, at 7:00 AM.\"\n}"
+  },
+  {
+    "kind": "approval",
+    "name": "request_booking_action",
+    "body": "{\n  \"decision\": \"approve\",\n  \"status\": \"confirmed\",\n  \"action\": {\n    \"action\": \"check_out\",\n    \"action_date\": \"2026-12-02\",\n    \"action_time\": \"07:00\"\n  }\n}"
+  },
+  {
+    "kind": "turn_status",
+    "name": "orchestrator",
+    "body": "{\n  \"status\": \"completed\",\n  \"elapsed_ms\": 3507.8\n}"
+  }
+]

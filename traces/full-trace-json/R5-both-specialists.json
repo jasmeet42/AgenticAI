@@ -1,0 +1,47 @@
+[
+  {
+    "kind": "specialist",
+    "name": "ask_booking_specialist",
+    "body": "{\n  \"request\": \"Please confirm the guest's checkout time for tomorrow at 7 AM.\"\n}"
+  },
+  {
+    "kind": "request",
+    "name": "get_my_booking",
+    "body": "{}"
+  },
+  {
+    "kind": "result",
+    "name": "get_my_booking",
+    "body": "{\n  \"id\": \"[redacted]\",\n  \"name\": \"[redacted]\",\n  \"room\": \"[redacted]\",\n  \"check_in_date\": \"2026-11-28\",\n  \"checkout_date\": \"2026-12-02\",\n  \"status\": \"checked-in\"\n}"
+  },
+  {
+    "kind": "specialist_summary",
+    "name": "ask_booking_specialist",
+    "body": "{\n  \"status\": \"completed\",\n  \"elapsed_ms\": 2495.7,\n  \"response\": \"Your checkout date is set for December 2, 2026. Would you like to proceed with checking out tomorrow, December 2, 2026, at 7 AM?\"\n}"
+  },
+  {
+    "kind": "specialist",
+    "name": "ask_kitchen_specialist",
+    "body": "{\n  \"request\": \"Please prepare breakfast for a guest who is checking out at 7 AM tomorrow.\"\n}"
+  },
+  {
+    "kind": "request",
+    "name": "get_kitchen_status",
+    "body": "{\n  \"meal\": \"breakfast\"\n}"
+  },
+  {
+    "kind": "result",
+    "name": "get_kitchen_status",
+    "body": "{\n  \"checked_at\": \"2026-12-01T09:44\",\n  \"is_open\": true,\n  \"meals\": {\n    \"breakfast\": {\n      \"opens\": \"07:00\",\n      \"closes\": \"10:00\",\n      \"is_open\": true\n    },\n    \"lunch\": {\n      \"opens\": \"12:00\",\n      \"closes\": \"15:00\",\n      \"is_open\": false\n    },\n    \"dinner\": {\n      \"opens\": \"17:00\",\n      \"closes\": \"21:00\",\n      \"is_open\": false\n    }\n  },\n  \"menu\": [\n    {\n      \"id\": \"veg-sandwich\",\n      \"name\": \"Veg Sandwich\",\n      \"price\": 8.5,\n      \"allergens\": [\n        \"gluten\",\n        \"dairy\"\n      ],\n      \"stock\": 12\n    },\n    {\n      \"id\": \"coffee\",\n      \"name\": \"Coffee\",\n      \"price\": 3.0,\n      \"allergens\": [],\n      \"stock\": 20\n    },\n    {\n      \"id\": \"oatmeal\",\n      \"name\": \"Oatmeal\",\n      \"price\": 5.0,\n      \"allergens\": [\n        \"oats\"\n      ],\n      \"stock\": 8\n    },\n    {\n      \"id\": \"scrambled-eggs\",\n      \"name\": \"Scrambled Eggs\",\n      \"price\": 7.5,\n      \"allergens\": [\n        \"eggs\",\n        \"dairy\"\n      ],\n      \"stock\": 6\n    },\n    {\n      \"id\": \"fruit-bowl\",\n      \"name\": \"Fruit Bowl\",\n      \"price\": 6.0,\n      \"allergens\": [],\n      \"stock\": 10\n    },\n    {\n      \"id\": \"peanut-noodles\",\n      \"name\": \"Peanut Noodles\",\n      \"price\": 9.0,\n      \"allergens\": [\n        \"peanuts\",\n        \"soy\",\n        \"gluten\"\n      ],\n      \"stock\": 5\n    },\n    {\n      \"id\": \"tomato-soup\",\n      \"name\": \"Tomato Soup\",\n      \"price\": 6.5,\n      \"allergens\": [],\n      \"stock\": 0\n    },\n    {\n      \"id\": \"tea\",\n      \"name\": \"Tea\",\n      \"price\": 2.5,\n      \"allergens\": [],\n      \"stock\": 18\n    }\n  ],\n  \"requested_meal\": \"breakfast\",\n  \"requested_meal_status\": {\n    \"opens\": \"07:00\",\n    \"closes\": \"10:00\",\n    \"is_open\": true\n  }\n}"
+  },
+  {
+    "kind": "specialist_summary",
+    "name": "ask_kitchen_specialist",
+    "body": "{\n  \"status\": \"completed\",\n  \"elapsed_ms\": 4638.2,\n  \"response\": \"The kitchen is open for breakfast tomorrow from 7:00 AM to 10:00 AM. Here’s the breakfast menu available:\\n\\n1. **Veg Sandwich** - $8.50 (Allergens: gluten, dairy)\\n2. **Coffee** - $3.00 (No allergens)\\n3. **Oatmeal** - $5.00 (Allergens: oats)\\n4. **Scrambled Eggs** - $7.50 (Allergens: eggs, dairy)\\n5. **Fruit Bowl** - $6.00 (No allergens)\\n6. **Peanut Noodles** - $9.00 (Allergens: peanuts, soy, gluten)\\n7. **Tomato Soup** - $6.50 (Out of stock)\\n8. **Tea** - $2.50 (No allergens)\\n\\nPlease let me know what items you would like to order for breakfast!\"\n}"
+  },
+  {
+    "kind": "turn_status",
+    "name": "orchestrator",
+    "body": "{\n  \"status\": \"completed\",\n  \"elapsed_ms\": 9612.4\n}"
+  }
+]

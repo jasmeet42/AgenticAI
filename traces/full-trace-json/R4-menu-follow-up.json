@@ -1,0 +1,27 @@
+[
+  {
+    "kind": "specialist",
+    "name": "ask_kitchen_specialist",
+    "body": "{\n  \"request\": \"What items are available on the breakfast menu?\"\n}"
+  },
+  {
+    "kind": "request",
+    "name": "get_kitchen_status",
+    "body": "{\n  \"meal\": \"breakfast\"\n}"
+  },
+  {
+    "kind": "result",
+    "name": "get_kitchen_status",
+    "body": "{\n  \"checked_at\": \"2026-12-01T09:35\",\n  \"is_open\": true,\n  \"meals\": {\n    \"breakfast\": {\n      \"opens\": \"07:00\",\n      \"closes\": \"10:00\",\n      \"is_open\": true\n    },\n    \"lunch\": {\n      \"opens\": \"12:00\",\n      \"closes\": \"15:00\",\n      \"is_open\": false\n    },\n    \"dinner\": {\n      \"opens\": \"17:00\",\n      \"closes\": \"21:00\",\n      \"is_open\": false\n    }\n  },\n  \"menu\": [\n    {\n      \"id\": \"veg-sandwich\",\n      \"name\": \"Veg Sandwich\",\n      \"price\": 8.5,\n      \"allergens\": [\n        \"gluten\",\n        \"dairy\"\n      ],\n      \"stock\": 12\n    },\n    {\n      \"id\": \"coffee\",\n      \"name\": \"Coffee\",\n      \"price\": 3.0,\n      \"allergens\": [],\n      \"stock\": 20\n    },\n    {\n      \"id\": \"oatmeal\",\n      \"name\": \"Oatmeal\",\n      \"price\": 5.0,\n      \"allergens\": [\n        \"oats\"\n      ],\n      \"stock\": 8\n    },\n    {\n      \"id\": \"scrambled-eggs\",\n      \"name\": \"Scrambled Eggs\",\n      \"price\": 7.5,\n      \"allergens\": [\n        \"eggs\",\n        \"dairy\"\n      ],\n      \"stock\": 6\n    },\n    {\n      \"id\": \"fruit-bowl\",\n      \"name\": \"Fruit Bowl\",\n      \"price\": 6.0,\n      \"allergens\": [],\n      \"stock\": 10\n    },\n    {\n      \"id\": \"peanut-noodles\",\n      \"name\": \"Peanut Noodles\",\n      \"price\": 9.0,\n      \"allergens\": [\n        \"peanuts\",\n        \"soy\",\n        \"gluten\"\n      ],\n      \"stock\": 5\n    },\n    {\n      \"id\": \"tomato-soup\",\n      \"name\": \"Tomato Soup\",\n      \"price\": 6.5,\n      \"allergens\": [],\n      \"stock\": 0\n    },\n    {\n      \"id\": \"tea\",\n      \"name\": \"Tea\",\n      \"price\": 2.5,\n      \"allergens\": [],\n      \"stock\": 18\n    }\n  ],\n  \"requested_meal\": \"breakfast\",\n  \"requested_meal_status\": {\n    \"opens\": \"07:00\",\n    \"closes\": \"10:00\",\n    \"is_open\": true\n  }\n}"
+  },
+  {
+    "kind": "specialist_summary",
+    "name": "ask_kitchen_specialist",
+    "body": "{\n  \"status\": \"completed\",\n  \"elapsed_ms\": 4219.3,\n  \"response\": \"The following items are available on the breakfast menu:\\n\\n1. **Veg Sandwich** - $8.50\\n   - Allergens: Gluten, Dairy\\n   - Stock: 12\\n\\n2. **Coffee** - $3.00\\n   - Allergens: None\\n   - Stock: 20\\n\\n3. **Oatmeal** - $5.00\\n   - Allergens: Oats\\n   - Stock: 8\\n\\n4. **Scrambled Eggs** - $7.50\\n   - Allergens: Eggs, Dairy\\n   - Stock: 6\\n\\n5. **Fruit Bowl** - $6.00\\n   - Allergens: None\\n   - Stock: 10\\n\\n6. **Peanut Noodles** - $9.00\\n   - Allergens: Peanuts, Soy, Gluten\\n   - Stock: 5\\n\\n7. **Tomato Soup** - $6.50\\n   - Allergens: None\\n   - Stock: 0 (Unavailable)\\n\\n8. **Tea** - $2.50\\n   - Allergens: None\\n   - Stock: 18\\n\\nPlease let me know what you would like to order!\"\n}"
+  },
+  {
+    "kind": "turn_status",
+    "name": "orchestrator",
+    "body": "{\n  \"status\": \"completed\",\n  \"elapsed_ms\": 9300.2\n}"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "kind": "specialist",
+    "name": "ask_kitchen_specialist",
+    "body": "{\n  \"request\": \"Please prepare and deliver 1 veg sandwich to the guest's room.\"\n}"
+  },
+  {
+    "kind": "request",
+    "name": "get_kitchen_status",
+    "body": "{\n  \"meal\": \"lunch\"\n}"
+  },
+  {
+    "kind": "result",
+    "name": "get_kitchen_status",
+    "body": "{\n  \"checked_at\": \"2026-12-01T01:16\",\n  \"is_open\": false,\n  \"meals\": {\n    \"breakfast\": {\n      \"opens\": \"07:00\",\n      \"closes\": \"10:00\",\n      \"is_open\": false\n    },\n    \"lunch\": {\n      \"opens\": \"12:00\",\n      \"closes\": \"15:00\",\n      \"is_open\": false\n    },\n    \"dinner\": {\n      \"opens\": \"17:00\",\n      \"closes\": \"21:00\",\n      \"is_open\": false\n    }\n  },\n  \"menu\": [\n    {\n      \"id\": \"veg-sandwich\",\n      \"name\": \"Veg Sandwich\",\n      \"price\": 8.5,\n      \"allergens\": [\n        \"gluten\",\n        \"dairy\"\n      ],\n      \"stock\": 12\n    },\n    {\n      \"id\": \"coffee\",\n      \"name\": \"Coffee\",\n      \"price\": 3.0,\n      \"allergens\": [],\n      \"stock\": 20\n    },\n    {\n      \"id\": \"oatmeal\",\n      \"name\": \"Oatmeal\",\n      \"price\": 5.0,\n      \"allergens\": [\n        \"oats\"\n      ],\n      \"stock\": 8\n    },\n    {\n      \"id\": \"scrambled-eggs\",\n      \"name\": \"Scrambled Eggs\",\n      \"price\": 7.5,\n      \"allergens\": [\n        \"eggs\",\n        \"dairy\"\n      ],\n      \"stock\": 6\n    },\n    {\n      \"id\": \"fruit-bowl\",\n      \"name\": \"Fruit Bowl\",\n      \"price\": 6.0,\n      \"allergens\": [],\n      \"stock\": 10\n    },\n    {\n      \"id\": \"peanut-noodles\",\n      \"name\": \"Peanut Noodles\",\n      \"price\": 9.0,\n      \"allergens\": [\n        \"peanuts\",\n        \"soy\",\n        \"gluten\"\n      ],\n      \"stock\": 5\n    },\n    {\n      \"id\": \"tomato-soup\",\n      \"name\": \"Tomato Soup\",\n      \"price\": 6.5,\n      \"allergens\": [],\n      \"stock\": 0\n    },\n    {\n      \"id\": \"tea\",\n      \"name\": \"Tea\",\n      \"price\": 2.5,\n      \"allergens\": [],\n      \"stock\": 18\n    }\n  ],\n  \"requested_meal\": \"lunch\",\n  \"requested_meal_status\": {\n    \"opens\": \"12:00\",\n    \"closes\": \"15:00\",\n    \"is_open\": false\n  }\n}"
+  },
+  {
+    "kind": "specialist_summary",
+    "name": "ask_kitchen_specialist",
+    "body": "{\n  \"status\": \"completed\",\n  \"elapsed_ms\": 2947.8,\n  \"response\": \"The kitchen is currently closed and will open for lunch at 12:00 PM. Unfortunately, I cannot place your order for the Veg Sandwich at this time. Please let me know if you'd like to order something else or if you'd like to wait until the kitchen opens.\"\n}"
+  },
+  {
+    "kind": "specialist",
+    "name": "ask_kitchen_specialist",
+    "body": "{\n  \"request\": \"Please prepare and deliver 1 coffee to the guest's room.\"\n}"
+  },
+  {
+    "kind": "request",
+    "name": "get_kitchen_status",
+    "body": "{\n  \"meal\": \"breakfast\"\n}"
+  },
+  {
+    "kind": "result",
+    "name": "get_kitchen_status",
+    "body": "{\n  \"checked_at\": \"2026-12-01T01:16\",\n  \"is_open\": false,\n  \"meals\": {\n    \"breakfast\": {\n      \"opens\": \"07:00\",\n      \"closes\": \"10:00\",\n      \"is_open\": false\n    },\n    \"lunch\": {\n      \"opens\": \"12:00\",\n      \"closes\": \"15:00\",\n      \"is_open\": false\n    },\n    \"dinner\": {\n      \"opens\": \"17:00\",\n      \"closes\": \"21:00\",\n      \"is_open\": false\n    }\n  },\n  \"menu\": [\n    {\n      \"id\": \"veg-sandwich\",\n      \"name\": \"Veg Sandwich\",\n      \"price\": 8.5,\n      \"allergens\": [\n        \"gluten\",\n        \"dairy\"\n      ],\n      \"stock\": 12\n    },\n    {\n      \"id\": \"coffee\",\n      \"name\": \"Coffee\",\n      \"price\": 3.0,\n      \"allergens\": [],\n      \"stock\": 20\n    },\n    {\n      \"id\": \"oatmeal\",\n      \"name\": \"Oatmeal\",\n      \"price\": 5.0,\n      \"allergens\": [\n        \"oats\"\n      ],\n      \"stock\": 8\n    },\n    {\n      \"id\": \"scrambled-eggs\",\n      \"name\": \"Scrambled Eggs\",\n      \"price\": 7.5,\n      \"allergens\": [\n        \"eggs\",\n        \"dairy\"\n      ],\n      \"stock\": 6\n    },\n    {\n      \"id\": \"fruit-bowl\",\n      \"name\": \"Fruit Bowl\",\n      \"price\": 6.0,\n      \"allergens\": [],\n      \"stock\": 10\n    },\n    {\n      \"id\": \"peanut-noodles\",\n      \"name\": \"Peanut Noodles\",\n      \"price\": 9.0,\n      \"allergens\": [\n        \"peanuts\",\n        \"soy\",\n        \"gluten\"\n      ],\n      \"stock\": 5\n    },\n    {\n      \"id\": \"tomato-soup\",\n      \"name\": \"Tomato Soup\",\n      \"price\": 6.5,\n      \"allergens\": [],\n      \"stock\": 0\n    },\n    {\n      \"id\": \"tea\",\n      \"name\": \"Tea\",\n      \"price\": 2.5,\n      \"allergens\": [],\n      \"stock\": 18\n    }\n  ],\n  \"requested_meal\": \"breakfast\",\n  \"requested_meal_status\": {\n    \"opens\": \"07:00\",\n    \"closes\": \"10:00\",\n    \"is_open\": false\n  }\n}"
+  },
+  {
+    "kind": "specialist_summary",
+    "name": "ask_kitchen_specialist",
+    "body": "{\n  \"status\": \"completed\",\n  \"elapsed_ms\": 3534.5,\n  \"response\": \"The kitchen is currently closed and will open for breakfast at 07:00. Unfortunately, I cannot place your order for coffee at this time. Please let me know if you'd like to order something else when the kitchen opens!\"\n}"
+  },
+  {
+    "kind": "turn_status",
+    "name": "orchestrator",
+    "body": "{\n  \"status\": \"completed\",\n  \"elapsed_ms\": 7872.1\n}"
+  }
+]
